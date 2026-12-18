@@ -303,9 +303,7 @@ export default function App() {
       <header className="sticky top-0 z-30 border-b border-white/[0.06] bg-black/70 px-4 py-3 backdrop-blur-xl">
         <div className="flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <div className="flex h-9 w-9 items-center justify-center rounded-2xl bg-gradient-to-br from-emerald-400 to-teal-600 text-sm font-black text-black shadow-lg shadow-emerald-500/20">
-              N
-            </div>
+            <img src="/favicon.svg" alt="" className="h-9 w-9 rounded-[10px] ring-1 ring-white/15" />
             <div>
               <p className="text-base font-semibold leading-none tracking-tight text-white">Nexo</p>
               <p className="mt-0.5 text-[11px] text-zinc-500">finanças pessoais</p>
